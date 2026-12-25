@@ -1,0 +1,133 @@
+{
+  "bundles": {
+    "masked-losses.zip": {
+      "parts": [
+        "masked-losses.zip.part01",
+        "masked-losses.zip.part02",
+        "masked-losses.zip.part03"
+      ],
+      "sha256": "d71ed958ea552870f58a7b4dd5d7a529c757e257c4eb0be238e55ee352535862"
+    },
+    "observation-gaps.zip": {
+      "parts": [
+        "observation-gaps.zip.part01",
+        "observation-gaps.zip.part02"
+      ],
+      "sha256": "60ca74d0d5ee81e33c8fc3e0f4a01548c749d9aac8dbffba2efec36acbf22477"
+    },
+    "robot.zip": {
+      "parts": [
+        "robot.zip"
+      ],
+      "sha256": "fedc474f44c7abf624c166b15df231e3e4bd4f30f244c301f433709803669c70"
+    },
+    "study.zip": {
+      "parts": [
+        "study.zip"
+      ],
+      "sha256": "f2d2d688b672d250ea00841fedf803c5a9f8e5ee0d9dae8cc0c315a95dc5c1cc"
+    }
+  },
+  "clean_sources": {
+    "prior/scieval-v4/prior/scieval-v3/src/forecasters.py": {
+      "distributed": "f332f7f99eacb31ff4845c1c20190a50d1d3df2a0513bd709befb31bc0d9f38d",
+      "original": "10d159325b3b1c9fa8d865f525983545a7e2ab93abfc55741bc5417b742fad19"
+    },
+    "prior/scieval-v4/src/adapt.py": {
+      "distributed": "f75efca5d1b61a7b5e12a491bfc09c067b23f35da73ce4e9cc76edd2d2a4b401",
+      "original": "a4fb6462fd614ddc61884163dfe344b07f0dbb83b659444ef3693a84b300b13e"
+    },
+    "prior/scieval-v4/src/lab.py": {
+      "distributed": "788d6706d392d0abffaa10d19950e05e17dd42387c2e0046564d3e82de4ae49d",
+      "original": "5b34a34d6588c056f80d6a0dc845f11db2de77815b7bb8b0aeeab891dde6c757"
+    },
+    "src/common5.py": {
+      "distributed": "61666a51ee005dbee3810aa2c6933f167e7b57af19feb6607ddc61e35e771140",
+      "original": "988e597eb92f4ac996842dfd2f20de4437c05d6c94454f1692665cc626ecf3a4"
+    },
+    "src/external_frozen.py": {
+      "distributed": "f87cf440495ba3453084a79dc0e17e13bbb28c30f6cb71b980d565a4b377973d",
+      "original": "8d03039b04f5a1b9ac8af5d334cdfe8976049f646a04149c8fa8d567afe36a5a"
+    }
+  },
+  "earlier_sources": {
+    "prior/observation-gaps/src/cohorts.py": {
+      "distributed": "49238d5a800e88109bf74b199a187d9a97644f288844dfd6e44cfad05f9ae7de",
+      "original": "d1219fa14edaf36fe0386616d6ff7e0061293f09a481b4edfa322b8b841ec5bb"
+    },
+    "prior/observation-gaps/src/evaluate.py": {
+      "distributed": "0bd8da1a44817187a0b725e56bcf86995bb34e30f23bce9427c9e5a0d971ba8e",
+      "original": "4e5e07874ce2f592df73d18bf22e243df227b93b5996bc19ef270de964b6193b"
+    },
+    "prior/observation-gaps/src/predictors.py": {
+      "distributed": "483563e739290623b49f2d37fac710f730c9351d48b6402281fdb91b4f8f8fc3",
+      "original": "9b74f396153dfc80817a0b9c86fd8cd6c60e0b3e3eb1fffe451e957da5eb76c0"
+    },
+    "prior/observation-gaps/src/select_models.py": {
+      "distributed": "81f106852aea8379d52e32451096f87aeef9aff20cada8cee494cbd39a9272d5",
+      "original": "c5bb3d87beb446076d93c6ff6359d71532484f7961e6064c06c905d43de64fc4"
+    },
+    "prior/scieval-v4/prior/scieval-v3/prior/scieval-v2/baseline/src/cohorts.py": {
+      "distributed": "49238d5a800e88109bf74b199a187d9a97644f288844dfd6e44cfad05f9ae7de",
+      "original": "d1219fa14edaf36fe0386616d6ff7e0061293f09a481b4edfa322b8b841ec5bb"
+    },
+    "prior/scieval-v4/prior/scieval-v3/prior/scieval-v2/baseline/src/predictors.py": {
+      "distributed": "483563e739290623b49f2d37fac710f730c9351d48b6402281fdb91b4f8f8fc3",
+      "original": "9b74f396153dfc80817a0b9c86fd8cd6c60e0b3e3eb1fffe451e957da5eb76c0"
+    },
+    "prior/scieval-v4/prior/scieval-v3/prior/scieval-v2/baseline/src/select_models.py": {
+      "distributed": "81f106852aea8379d52e32451096f87aeef9aff20cada8cee494cbd39a9272d5",
+      "original": "c5bb3d87beb446076d93c6ff6359d71532484f7961e6064c06c905d43de64fc4"
+    }
+  },
+  "figure_pixels": {
+    "budget.png": "1a54c086bb2b5679909edceca1c4e29cd8c9acff3d3ff922f780c3d1b566536a",
+    "candidates.png": "2cdbd01bc74f6603f2609f213faf9ed3c5a4afe64a499a6b4afea5cb00cfa278",
+    "costs.png": "6d6320511541be19ab29576c67f59c57cebc13432a7ec3c9050421a4a9ef879a",
+    "design.png": "ef2dfd7f9cf645244f32702462d93645da1d2f03c8fb1350e8067784513370d7",
+    "example.png": "85e83d67639e769da7c79022694f7c14f86527edb0265e74493cec9ede4754a0",
+    "labels.png": "f634f5359f3f4eca893f56933762e03cb9164e36c7b0119a1ebaff24785ac343",
+    "matched.png": "d4e6a80f091b39d35e2c9b34d5b116e8aacd3f9c6688363a0720d62aed271086",
+    "pilot.png": "350102995216764cf958fc8bf29adf803de4c9e76b83fcec1500458d37e314ca",
+    "revisit.png": "44563e25f48b898aed8dc87638efbeb99b2b1aaab4875f4a1988650cba75cebf",
+    "sensitivity.png": "afb0e2fc7845c8f49779aac56e3e16a39d2be2e9e417d2d03aa3d8f8045270a3",
+    "transfer.png": "1fd05c2447b0420166c5c44e8005c387eff041d70022546c31de911db18c92e1",
+    "winners.png": "618991e48f3f889c7b834087aef97964c9d1dca51879d73dd64320cf0ff271a0"
+  },
+  "files": {
+    "experiments/audit.py": "eeef8a7059afe79d9f3d6bb802af94f9dc0507607f6d28e59f2f754342d107bc",
+    "experiments/compare.py": "fdbdca3e2e4ceeb45ece77cac5c4a8c53f7842ef7ca87c3f32531d6ef8f33b1d",
+    "experiments/config.json": "da837cd09eb41a8e34e5eaf219f9d6dfe3580b61b678423507aea01fb3729f1f",
+    "experiments/export_losses.py": "0ad0dacfa2c63783a995a643f9001648ab34b45e3f17e8cad07435a73dbc1229",
+    "experiments/figures.py": "fd8adf159d4a3fb6b19eeaa0e2be9e37c65001c5578d03db9a8c3a22b521589a",
+    "experiments/independent_audit.py": "93f0d20ecd443751cde88483d4cb2263b8994c39256d0e1d857a08ceb123d84d",
+    "experiments/independent_paired_audit.py": "f6068def3aafa1eee202cb1720ac905d0cd017ff8892f9d8515061e8c4621686",
+    "experiments/prepare.py": "93fcde23eacd0ca1ac62fd88129875a431f6591c5adfcc5e80d46e743032de9b",
+    "experiments/review_audit.py": "02170c925f8b814065c13bdebfae24c4967cd1a078d87b2a8de72f7ac599437b",
+    "experiments/run.py": "4162a5c952b1c1c4c7017d0ba836e45abb9bbcd41a2c448954b82a49fe4097ea",
+    "experiments/toolkit_test.py": "383b9ccb6319c2fefd51457adde9b94df3aba5881d5b2c908dc939ff737bedb9",
+    "results/heldout.csv": "3be5209935d2fafd63f259e097e2a82ef6dd8df68e8332510f121eb5d3186ec6",
+    "results/review_family.csv": "41a53617d9dbb7fe374d5493018961ddc698dc62dddaadd82dd412632ee4559f",
+    "results/review_switch_summary.csv": "a41db377f904227a5e77e102ea589e840e686401ca045a3ba538f2d8b8035c31",
+    "results/stages.npz": "6449570e72074d61c5550059fe227e2233614d48680d5f2d712065556008b2f9",
+    "src/common5.py": "61666a51ee005dbee3810aa2c6933f167e7b57af19feb6607ddc61e35e771140",
+    "src/decision.py": "669ee3a9dd51b98c47ad6f9c9abcf4064a9808f5554bcf4d06c0dadfc5d0b3ad",
+    "src/domains.py": "53bbfac1645d17dc23c7e5d6562b121f27c81fd2f8fcc30fb4067873eed324da",
+    "src/external_frozen.py": "f87cf440495ba3453084a79dc0e17e13bbb28c30f6cb71b980d565a4b377973d",
+    "src/final_figures.py": "7453a1716e9e1649170f52b08379449376cf5bde050c22edf4e58cc2cc9a4ecf",
+    "src/fit.py": "9b9b4463194bb0b9b6fcbb819fe7723a9401eef809a5207b013137367d8d64fe",
+    "src/kitti.py": "8a722d926e99b61419916697e1b92c3f05c6ee1b02d9a52dfb8c6f8d5b559e25",
+    "src/link.py": "04db224c688aa1272ed8f27ac9f5889bad89c9967ba960f4483edc8132061eb4",
+    "src/paired.py": "f73c06bd831a93fb30e7834e02657f97feca8f3839a8a0efcd0d6d69f50bc24d",
+    "src/pedestrian.py": "b7d10ecdd1f5d772e14443e544b657288c591a1b0f6b7f813495d94f3ab4f0b2",
+    "src/plots.py": "7a4fc9e70c15ba2a1cba6b1fb8a64f530fdf9bc4e59711cdc9b26e2e0a9f1513",
+    "src/reassignment.py": "ded779b0dd8ab8bbf9e913672bf52fea7a99c03fcf7cd1a0f4a9deed21317f07",
+    "src/review_coverage.py": "a0ff120a86337efc5da7a427edfdd06a9276e9b474d9416e23a790aec15d8933",
+    "src/review_design.py": "3c408db7353c63ae9edcc5c909911b722c6fbd38cb93224ac26fdc5da7e98a40",
+    "src/review_lstm.py": "eaf10295e9b373859975bf5a8be0814f22da118b31f54106ddd5200f55e664ad",
+    "src/review_summary.py": "97141792339b46662ad1ed1c2f2bbb1b06c51b9462b02fe628c1a118b72605bf",
+    "src/review_switch.py": "ccf7a71eb01403d34b3c4fb8221c8f2dad85cc9a29eb69d08bc409bf9c6facf2",
+    "src/toolkit.py": "9f0c0e842f4baff7939d39f50ef61666f99fe7cd2011e8fb68675c6358a63cb1",
+    "src/vision.py": "a15492d231c9cfd8d8e4ed694ce5ad49b584183465905748acfa480d4aaaab58"
+  }
+}

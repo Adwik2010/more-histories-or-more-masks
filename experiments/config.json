@@ -1,0 +1,44 @@
+{
+  "seed": 501227,
+  "train_steps": 1200,
+  "check_every": 400,
+  "learning_rate": 0.002,
+  "batch": 192,
+  "weight_decay": 0.01,
+  "widths": [
+    32,
+    96
+  ],
+  "mixtures": [
+    0,
+    0.5,
+    1
+  ],
+  "losses": [
+    "absolute",
+    "squared"
+  ],
+  "costs": [
+    0,
+    18,
+    36,
+    54,
+    81,
+    108,
+    162,
+    324,
+    648,
+    1296
+  ],
+  "regression_penalty": 0.2,
+  "bootstrap": 50000,
+  "repeats": 24,
+  "primary_methods": [
+    "uniform",
+    "default",
+    "fixed"
+  ],
+  "calibration_minimum": 10,
+  "minimum_grids": 20,
+  "cost_for_large": 0.1
+}
