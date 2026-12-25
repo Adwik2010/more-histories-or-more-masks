@@ -5,3 +5,14 @@ replay/
 cache/
 .env
 .DS_Store
+/prior/
+/docs/
+/data/final/
+/data/kitti/
+/data/language/
+/data/vision.json
+/data/README.md
+/results/*.csv
+!/results/review_family.csv
+!/results/review_switch_summary.csv
+!/results/heldout.csv
