@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.csv -text
+*.zip binary
+*.npz binary
+*.gz binary
+*.pt binary
